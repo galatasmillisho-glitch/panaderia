@@ -1,0 +1,715 @@
+<!--***************************************************************************************************************-->
+<!--                                    EL MOLINO DEL NORTE - PERU                                                 -->
+<!--***************************************************************************************************************-->
+ <!-- *******************************************************************
+  *                                                                     *
+  *                   🌾 PANADERÍA • EL MOLINO DEL NORTE 🌾            *
+  *                                                                     *
+  *                         ________||________                          *
+  *                       /          ||         \                       *
+  *                      /   ⚙️       ||      ⚙️   \                   *
+  *                     /____________||___________\                     *
+  *                     |            ||            |                    *
+  *                     |   ______   ||   ______   |                    *
+  *                     |  |      |  ||  |      |  |                    *
+  *                     |  |______|  ||  |______|  |                    *
+  *                     |____________________________|                  *
+  *                                                                     *
+  *                🥖 Pan fresco    🥐 Tradición     🍞 Calidad       *
+  *                                                                     *
+  ***********************************************************************-->
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<!--------------------------------------------Meta Datos------------------------------------------------------------->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Molino del Norte - Indenpendencia </title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="shortcut icon" href="iconos-favicons/icono.png" type="image/png">
+    <meta name="description" content="Somos una página web dedicada a la venta de panes, pasteles y cafes ">
+    <meta name="keywords" content="panes,pasteles,Cafes,venta en linea,comida saludable">
+    <meta name="author" content="Frank">
+    <meta name="title" content="molino del norte">
+</head>
+<body>
+    <!---------------------------------------     Menu de navegacón  ---------------------------------------------------->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <img src="iconos-favicons/icono.png" alt="Logo" class="brand-logo">
+        <span class="brand-name"><img src="iconos-favicons/NOMBRE.png" alt="" style="width: 130px; margin-top: 10px;"></span>
+      </a>
+
+      <button class="btn burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#" class="nav-link">Inicio</a></li>
+
+          <li class="nav-item has-dropdown">
+            <button class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">
+              Nuestras Carta
+              <svg class="chev" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 10l5 5 5-5z"></path>
+              </svg>
+            </button>
+            <ul class="dropdown" role="menu">
+              <li role="none"><a role="menuitem" href="#cafes">cafes</a></li>
+              <li role="none"><a role="menuitem" href="#panes-salado">panes salado</a></li>
+              <li role="none"><a role="menuitem" href="#panes-Semidulse">panes Semidulse</a></li>
+              <li role="none"><a role="menuitem" href="#postres">postres</a></li>
+              <li role="none"><a role="menuitem" href="#postresHelados">postres Helados</a></li>
+            </ul>
+          </li>
+
+            <li class="submenuSoo">
+                <a href="#" class="nav-link" >Siguenos ▾ </a>
+                <ul class="submenuSociales">
+                    <li><a href="https://www.tiktok.com/@el.molino.del.nor?_r=1&_t=ZM-91x1aWquS3E" class="nav-link" >Tiktok</a></li>
+                    <li><a href="https://www.instagram.com/elmolinodelnorte/?utm_source=ig_web_button_share_sheet" class="nav-link" >Instagram</a></li>
+                    <li><a href="#" class="nav-link" >Facebook</a></li>
+                </ul>
+            </li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <button class="btn icon-btn" id="searchBtn" aria-label="Abrir búsqueda">
+            <a href="https://w.app/thxqj9"><img src="iconos-favicons/whatsapp-logo-icon-png-svg.png" alt="" style="width: 110px;"></a>
+          </button>
+          <form class="search-form" id="searchForm" role="search" aria-hidden="true">
+            <input type="search" placeholder="Buscar..." aria-label="Buscar" />
+          </form>
+        </div>
+
+        <div class="profile has-dropdown">
+          <button class="profile-btn" id="profileBtn" aria-haspopup="true" aria-expanded="false">
+            <img src="iconos-favicons/avatar.jpeg" alt="Avatar" class="avatar">
+          </button>
+          <ul class="dropdown dropdown-right" role="menu">
+            <li role="none"><a role="menuitem" href="#">Mi cuenta</a></li>
+            <li role="none"><a role="menuitem" href="#">Ajustes</a></li>
+            <li role="none"><a role="menuitem" href="#">Cerrar sesión</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </header>
+  <div class="carousel" id="carousel">
+        <div class="header-content ">
+            <h1>El molino del norte</h1>
+            <p>
+            El Molino del Norte es una panadería artesanal que ofrece panes, pasteles y dulces frescos cada día, elaborados con ingredientes de calidad y tradición familiar. <br>
+            "Porque el mejor sabor comienza en casa"
+            </p>
+            <a href="https://www.instagram.com/elmolinodelnorte/?utm_source=ig_web_button_share_sheet" class="btn-1">Informacion</a>
+        </div>
+    <div class="slides" id="slides">
+      <section class="img slide s1"></section>
+      <section class="img slide s2"></section>
+      <section class="img slide s3"></section>
+      <section class="img slide s4"></section>
+      <section class="img slide s5"></section>
+      <section class="img slide s6"></section>
+      <section class="img slide s7"></section>
+      <section class="img slide s8"></section>
+      <section class="img slide s9"></section>
+      <section class="img slide s10"></section>
+    </div>
+    <button class="nave left" id="prev">&#10094;</button>
+    <button class="nave right" id="next">&#10095;</button>
+    <div class="dots" id="dots"></div>
+  </div>
+    <section class="panadería">
+        <img class="panadería-img1" src="iconos-favicons/der.png" alt="">
+        <img class="panadería-img2" src="iconos-favicons/iqz.png" alt="">
+        <div class="panadería-content container">
+            <h2>BIENVENIDOS  A :<br> EL MOLINO DEL NORTE</h2>
+            <p class="txt-p">
+                Un espacio acogedor donde el aroma del café recién preparado se fusiona con una amplia variedad de sabores. Ofrecemos panes salados, semidulces, postres tradicionales y postres helados, todos elaborados artesanalmente cada día con ingredientes frescos y recetas únicas. Nuestro propósito es brindarte un ambiente cálido para disfrutar, relajarte y deleitarte con una bebida perfecta acompañada de cualquiera de nuestras especialidades, preparadas con dedicación y cariño.
+            </p>
+            <div class="panadería-group">
+                <div class="panadería-1">
+                    <img src="iconos-favicons/1.jpg" alt="">
+                    <h3>Panes</h3>
+                    <p>
+                        <strong>Bienvenido a nuestra <br> panadería:</strong><br>
+                        Un espacio donde el aroma del café recién preparado se mezcla con la perfecta combinación de panes salados y semidulces. 
+                        <br>
+                        <br>
+                        Ofrecemos una variedad de opciones artesanales, elaboradas cada día con ingredientes frescos y recetas únicas que equilibran sabor y textura. Nuestro propósito es brindarte un ambiente acogedor para disfrutar, relajarte y deleitarte con un buen café acompañado de un pan salado o semidulce preparado con dedicación.
+                    </p>
+                </div>
+                <div class="panadería-1">
+                    <img src="iconos-favicons/2.jpeg" alt="">
+                    <h3>Postres</h3>
+                    <p>
+                        <strong>Bienvenido a nuestra <br> panadería:</strong><br>
+                        Un rincón especial donde el aroma del café recién preparado se fusiona con la dulzura irresistible de nuestros postre. 
+                        <br>
+                        <br>
+                        Ofrecemos una variedad de creaciones artesanales, elaboradas cada día con ingredientes frescos y recetas únicas. Nuestro propósito es brindarte un ambiente acogedor para disfrutar, relajarte y deleitarte con un buen café acompañado de un pan postre preparado con todo el cuidado que merece.
+                    </p>
+                </div>
+                <div class="panadería-1">
+                    <img src="iconos-favicons/3.jpg" alt="">
+                    <h3>Postres helados</h3>
+                    <p>
+                        <strong>Bienvenido a nuestra <br> panadería : </strong><br>
+                        un espacio donde el aroma del café recién preparado se complementa con la frescura y dulzura de nuestros postres helados. 
+                        <br>
+                        <br>
+                        Ofrecemos una variedad de delicias artesanales, elaboradas cada día con ingredientes frescos y combinaciones únicas de lo cremoso de nuestros postres. Nuestro propósito es brindarte un ambiente acogedor para disfrutar, relajarte y deleitarte de un postre helado preparado con dedicación.
+                    </p>
+                </div>
+                <div class="panadería-1">
+                    <img src="iconos-favicons/4.jpeg" alt="">
+                    <h3>Cafes</h3>
+                    <p>
+                        <strong>Bienvenido a nuestra <br> panadería : </strong><br>
+                        Un lugar donde el aroma del café recién molido se convierte en el protagonista de cada visita.  
+                        <br>
+                        <br>
+                        Ofrecemos una variedad de bebidas artesanales, desde cafés clásicos hasta creaciones especiales preparadas con ingredientes frescos y de gran calidad. Nuestro propósito es brindarte un ambiente acogedor para disfrutar, relajarte y saborear una bebida perfecta que acompañe tus momentos del día.
+                    </p>
+                </div>
+            </div>
+            <a href="https://www.tiktok.com/@el.molino.del.nor?_r=1&_t=ZM-91x1aWquS3E" class="btn-1">Informacion</a>
+        </div>
+    </section>
+    <div id="panes-salado"  class="separataDeTarjeta img"></div>
+<!---------------------------------------     TarjetasDePanesSalados     --------------------------------------------------->
+    <section class="TarjetasDePanes">
+        <h2>PANES - SALADOS</h2>
+        <div class="cartas">
+            <div class="carta">
+                <img src="imagenes/PANES-SALADOS/PAN FRANCES.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Pan Francés</h3>
+                    <p>4x S/. 1.00. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/PANES-SALADOS/PAN CIABATTA.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Pan ciabatta</h3>
+                    <p>4x S/. 1.00. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/PANES-SALADOS/PAN CARIOCA.webp" alt="">
+                <div class="carta-content">
+                    <h3>Pan carioca</h3>
+                    <p>4x S/. 1.00. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+        </div>
+            <div class="carta">
+                <img src="imagenes/PANES-SALADOS/PAN BAGUETTE.jpg" alt="" style="height: 400px;">
+                <div class="carta-content">
+                    <h3>Pan Baguette</h3>
+                    <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; S/.2.00 C/U (cada unidad). &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+    </section>
+    <div id="panes-Semidulse" class="separataDeTarjeta img"></div>
+    <!--------------------------------------- TarjetasDePanesSemiDulse --------------------------------------------------->
+    <section class="TarjetasDePanes">
+        <h2 >PAN SEMI DULCE</h2>
+        <div class="cartas">
+            <div class="carta">
+                <img src="imagenes/PANES-SEMIDULCES/PAN ARABE.webp" alt="">
+                <div class="carta-content">
+                    <h3>Pan árabe</h3>
+                    <p>3x S/. 1.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/PANES-SEMIDULCES/PAN ARABE INTEGRAL (2).jpg" alt="">
+                <div class="carta-content">
+                    <h3>Pan árabe integral </h3>
+                    <p> 3x S/.1.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/PANES-SEMIDULCES/PAN CARACOL.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Pan caracol </h3>
+                    <p>4x S/.1.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+                        <div class="carta">
+                <img src="imagenes/PANES-SEMIDULCES/PAN INTEGRAL.webp" alt="">
+                <div class="carta-content">
+                    <h3>Pan integral </h3>
+                    <p>4x S/.1.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/PANES-SEMIDULCES/PAN CHIRIMOYA.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Pan chirimoya </h3>
+                    <p>3x S/.1.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>            <div class="carta">
+                <img src="imagenes/PANES-SEMIDULCES/PAN MANTECA.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Pan Manteca</h3>
+                    <p>5x S/.1.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/PANES-SEMIDULCES/PAN PIZZA.webp" alt="">
+                <div class="carta-content">
+                    <h3>Pan pizza</h3>
+                    <p>4x S/.1.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/PANES-SEMIDULCES/PAN YEMA REDONDO.webp" alt="">
+                <div class="carta-content">
+                    <h3>Pan yema redonda </h3>
+                    <p>4x S/.1.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>            <div class="carta">
+                <img src="imagenes/PANES-SEMIDULCES/PAN YEMA LARGA.webp" alt="">
+                <div class="carta-content">
+                    <h3>Pan yema larga </h3>
+                    <p>4x S/.1.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/PANES-SEMIDULCES/PAN COLIZA.webp" alt="">
+                <div class="carta-content">
+                    <h3>Pan coliza</h3>
+                    <p>4x S/.1.00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20panes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="postres" class="separataDeTarjeta img"></div>
+        <!--------------------------------------- TarjetasDePostres --------------------------------------------------->
+    <section class="TarjetasDePanes">
+        <h2 >POSTRES</h2>
+        <div class="cartas">
+            <div class="carta">
+                <img src="imagenes/postres/alfajores.jpg" alt="">
+                <div class="carta-content">
+                    <h3>alfajor</h3>
+                    <p>S/. 2.00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postres/pionono de vainilla.jpg" alt="">
+                <div class="carta-content">
+                    <h3>pionono de vainilla</h3>
+                    <p>S/. 2.50  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postres/pionono de chocolate.avif" alt="">
+                <div class="carta-content">
+                    <h3>pionono de chocolate</h3>
+                    <p>S/. 2.50&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+                        <div class="carta">
+                <img src="imagenes/postres/pay de manzana.webp" alt="">
+                <div class="carta-content">
+                    <h3>pay de manzana </h3>
+                    <p> S/. 3.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postres/pastelitos de manzanas.jpg" alt="">
+                <div class="carta-content">
+                    <h3>pastelito de manzana </h3>
+                    <p>S/. 3.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>            <div class="carta">
+                <img src="imagenes/postres/empanada de pollo.jpg" alt="">
+                <div class="carta-content">
+                    <h3>empanada de pollo </h3>
+                    <p>S/. 3.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postres/empanada de carne.jpg" alt="">
+                <div class="carta-content">
+                    <h3>empana de carne </h3>
+                    <p>S/. 3.50&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postres/galletas de chocolate.webp" alt="">
+                <div class="carta-content">
+                    <h3>galleta de chocolate</h3>
+                    <p>S/. 2.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="postresHelados" class="separataDeTarjeta img"></div>
+            <!------------------------------------ TarjetasDePostresHelado ------------------------------------------------>
+    <section class="TarjetasDePanes">
+        <h2>POSTRES HELADOS</h2>
+        <div class="cartas">
+            <div class="carta">
+                <img src="imagenes/postresHelados/3 leches lucuma.jpg" alt="">
+                <div class="carta-content">
+                    <h3>3 leches de lúcuma </h3>
+                    <p>S/. 5.00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/tre leches de vainilla.webp" alt="">
+                <div class="carta-content">
+                    <h3>3 leches de vainilla</h3>
+                    <p>S/. 5.00  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/3 leches de  moca.avif" alt="">
+                <div class="carta-content">
+                    <h3>3 leches de moka </h3>
+                    <p>S/. 5 .00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+                        <div class="carta">
+                <img src="imagenes/postresHelados/torta helada.avif" alt="">
+                <div class="carta-content">
+                    <h3>torta helada</h3>
+                    <p> S/. 4.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/chesskake de maracuya.jpg" alt="">
+                <div class="carta-content">
+                    <h3>CheeseCake maracuyá </h3>
+                    <p>S/. 5.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>            <div class="carta">
+                <img src="imagenes/postresHelados/cheesecake de fresa.webp" alt="">
+                <div class="carta-content">
+                    <h3>CheeseCake de fresa </h3>
+                    <p>S/. 5.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/cheesecake de saúco.jpg" alt="">
+                <div class="carta-content">
+                    <h3>CheeseCake de Saúco </h3>
+                    <p>S/. 5.50&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/Cheesecake de Oreo.jpg" alt="">
+                <div class="carta-content">
+                    <h3>CheeseCake de oreo </h3>
+                    <p>S/. 5.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/cheesecake durazno.png" alt="">
+                <div class="carta-content">
+                    <h3>CheeseCake de durazno </h3>
+                    <p>S/. 5.50&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/milhojas de fresa.webp" alt="">
+                <div class="carta-content">
+                    <h3>mil hojas de fresa</h3>
+                    <p>S/. 4.00  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/mil hojas de duranzo.jpeg" alt="">
+                <div class="carta-content">
+                    <h3>mil hojas de durazno  </h3>
+                    <p>S/. 4.00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+                        <div class="carta">
+                <img src="imagenes/postresHelados/mousse de chocolate.avif" alt="">
+                <div class="carta-content">
+                    <h3>mousse de chocolate</h3>
+                    <p> S/. 5.00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/mousse de lucuma.jpg" alt="">
+                <div class="carta-content">
+                    <h3>mousse de lúcuma </h3>
+                    <p>S/. 5.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>            <div class="carta">
+                <img src="imagenes/postresHelados/Tartaleta-de-fresa.webp" alt="">
+                <div class="carta-content">
+                    <h3>tartaleta de fresa </h3>
+                    <p>S/. 4.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/donas.jpg" alt="">
+                <div class="carta-content">
+                    <h3>donas </h3>
+                    <p>S/. 4.50&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/trufa de chocolate.avif" alt="">
+                <div class="carta-content">
+                    <h3>trufa de chocolate </h3>
+                    <p>S/. 2.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/gelatina de cafe.jpg" alt="">
+                <div class="carta-content">
+                    <h3>gelatina de cafe</h3>
+                    <p>S/. 3.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/postresHelados/gelatina sunset.webp" alt="">
+                <div class="carta-content">
+                    <h3>gelatina Sun Set</h3>
+                    <p>S/. 3.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20postres%20Helados%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div id="cafes" class="separataDeTarjeta img"></div>
+                <!------------------------------------ TarjetasDeCafes ------------------------------------------------>
+    <section class="TarjetasDePanes">
+        <h2 >CAFES</h2>
+        <div class="cartas">
+            <div class="carta">
+                <img src="imagenes/bebidas/cafe.jpg">
+                <div class="carta-content">
+                    <h3>café </h3>
+                    <p>S/. 4.00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/cafe espresso.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Espresso</h3>
+                    <p>S/. 5.50  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/pumpkin spiced latte.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Pumpkin spice Lattle </h3>
+                    <p>S/. 7.00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/Dirty matcha.webp" alt="">
+                <div class="carta-content">
+                    <h3>Dirty matcha </h3>
+                    <p> S/. 9.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/orange coffe.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Orange cold brew </h3>
+                    <p>S/. 9.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/carajillo.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Carajillo </h3>
+                    <p>S/. 10.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/affogato.webp" alt="">
+                <div class="carta-content">
+                    <h3>Affogato </h3>
+                    <p>S/. 10.00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/frappe.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Frappé </h3>
+                    <p>S/. 8.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/Iced latte.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Iced Lattle </h3>
+                    <p>S/. 12.00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/irish coffe.webp" alt="">
+                <div class="carta-content">
+                    <h3>Irish Coffe </h3>
+                    <p>S/. 10.00  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/milshake de cafe.webp" alt="">
+                <div class="carta-content">
+                    <h3>MilkShake de café </h3>
+                    <p>S/. ?.00&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/cafe bombón.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Café bombón </h3>
+                    <p> S/. 7.50&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/Café vienés.webp" alt="">
+                <div class="carta-content">
+                    <h3>Café vienés </h3>
+                    <p>S/. 7.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/frappe de caramelo.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Frappé de caramelo </h3>
+                    <p>S/. 9.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/shaken espresso.webp" alt="">
+                <div class="carta-content">
+                    <h3>Shaken espresso </h3>
+                    <p>S/. 6.50&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/lattle de arandanos.webp" alt="">
+                <div class="carta-content">
+                    <h3>Lattle de arandanos </h3>
+                    <p>S/. 11.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/frappe de lucúma.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Frappé de Lúcuma </h3>
+                    <p>S/. 13.50 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/banana lattle.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Banana Lattle </h3>
+                    <p>S/. 10.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/mango lattle.avif" alt="">
+                <div class="carta-content">
+                    <h3>Mango Lattle </h3>
+                    <p>S/. 10.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+            <div class="carta">
+                <img src="imagenes/bebidas/frappe de calabaza.jpg" alt="">
+                <div class="carta-content">
+                    <h3>Frappé de calabaza</h3>
+                    <p>S/. 13.00 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a class="adopt-btn" href="https://wa.me/51925833941?text=¡Holaaa%20mi%20panadería%20favorita!%20🥰%0AMe%20interesa%20qué%20Caffes%20tienen%20hoy">SELECCIONAR</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="separataDeTarjeta img"></div>
+<!-------------------------------------------     General     -------------------------------------------------------->
+    <section class="general">
+        <div class="general-1">
+            <h2 id="beneficios">BENEFICIOS</h2>
+            <p>
+                “Una panadería excelente: siempre encuentro pan fresco, variedad para todos los gustos y una atención súper amable. Los precios son accesibles, las promociones ayudan bastante y además puedo hacer mis pedidos por WhatsApp sin esperar. Un lugar confiable, familiar y con productos realmente deliciosos. ¡Totalmente recomendado!”
+            </p>
+            <a href="https://chapela.es/beneficios-del-pan/?srsltid=AfmBOorRnRm7-Nu2HcJ5fdV4pXnINDuwT97cLngXV0Mi_4xUbV1Xx0_N" class="btn-1">Informacion</a>
+        </div>
+        <div class="general-2"></div>
+    </section>
+
+    <section class="general">
+        <div class="general-3"></div>
+
+        <div class="general-1">
+        <h2>experiencia en tu panadería</h2>
+            <p>
+                “La experiencia en nuestra panadería es cálida y agradable desde el primer momento: el aroma del pan recién horneado, la atención amable y rápida, y la variedad de productos hacen que cada visita sea especial. Nuestro espacio es familiar, limpio y acogedor, pensado para que cada cliente disfrute su compra con comodidad y confianza. Aquí no solo vienes por pan, vienes por una experiencia que te hace querer volver.”
+            </p>
+            <a href="https://www.indeed.com/orientacion-profesional/como-encontrar-empleo/como-se-trabaja-panaderia-perfil-panadero" class="btn-1">Informacion</a>
+        </div>
+    </section>
+
+<!---------------------------------------------     Footer     --------------------------------------------------------->
+    <footer class="footer">
+        <div class="footer-content container">
+            <div class="link"> 
+                <h3>Servicios Locales</h3>
+                <ul>
+                    <li><a href="#">Venta u locacion</a></li>
+                    <li><a href="#">Delibery</a></li>
+                    <li><a href="#">recomendacion</a></li>
+                </ul>
+            </div>
+            <div class="link"> 
+                <h3>Compañía</h3>
+                <ul>
+                    <li><a href="#">Nosotros</a></li>
+                    <li><a href="#">Nuestros Servicios</a></li>
+                    <li><a href="#">Politica de Privacidad</a></li>
+                    <li><a href="#">Suscribete</a></li>
+                </ul>
+            </div>
+            <div class="link"> 
+                <h3>Ayuda</h3>
+                <ul>
+                    <li><a href="#">preguntas</a></li>
+                    <li><a href="#">Soporte</a></li>
+                    <li><a href="#">Herramientas</a></li>
+                    <li><a href="#">Centro de privacidad</a></li>
+                </ul>
+            </div>
+            <div class="link"> 
+                <h3>Siguenos</h3>
+                <ul>
+                    <li><a href="#">
+                        <img src="iconos-favicons/r1.png" alt="">
+                    </a></li>
+                    <li><a href="#">
+                        <img src="iconos-favicons/r2.png" alt="">
+                    </a></li>
+                    <li><a href="#">
+                        <img src="iconos-favicons/r3.png" alt="">
+                    </a></li>
+                    <li><a href="#">
+                        <img src="iconos-favicons/r4.png" alt="">
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+            <div class="derechos">
+                <p>&copy; 2025 El Molino del Norte - Todos los derechos reservados.</p>
+            </div>
+    </footer>
+    <script src="Scrip/script.js"></script>
+</body>
+</html>

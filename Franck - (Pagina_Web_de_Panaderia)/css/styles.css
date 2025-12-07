@@ -1,0 +1,395 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+:root{
+  --bg: rgba(255,255,255,0.6);
+  --glass: rgba(255,255,255,0.08);
+  --accent: #3b82f6;
+  --text: #0f172a;
+  --muted: #6b7280;
+  --shadow: 0 6px 20px rgba(2,6,23,0.12);
+  --blur: 10px;
+  --radius: 12px;
+  --gap: 1rem;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+/* Ocultar el submenú */
+.submenuSociales {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  padding: 10px 0;
+  border-radius: 6px;
+  min-width: 150px;
+}
+.submenuSociales li:hover a   {
+    margin-left: 10px;
+    color: #3b82f6;
+}
+.submenuSociales li a   {
+    margin-left: 10px;
+}
+/* Mostrar submenú con el cursor */
+.submenuSoo:hover .submenuSociales {
+  display: block;
+  margin-top: 15px;
+  margin-left: 500px;
+   padding: 10px 0;
+}
+                    /*-----------------------------------------------*/
+                    /*>>>>>>>>>>>>> Styles Del Header <<<<<<<<<<<<<<<*/
+                    /*-----------------------------------------------*/
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+.header-content {
+    text-align: center;
+    position: absolute;
+    z-index: 2;
+    margin-top: 160px;
+}
+
+.navbar {
+position:sticky; top:0; z-index:1000;
+backdrop-filter: blur(var(--blur));
+background: linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.55));
+border-bottom: 1px solid rgba(15,23,42,0.04);
+box-shadow: var(--shadow);
+}
+
+.nav-container{
+max-width:1200px; margin:0 auto; padding:0.6rem 1rem;
+display:flex; align-items:center; gap:var(--gap);
+}
+
+.brand{ display:flex; align-items:center; gap:0.6rem; text-decoration:none; color:var(--text); }
+.brand-logo{ width:50px; height:50px; border-radius:8px; object-fit:cover; }
+.brand-name{ font-weight:700; font-size:1.05rem; letter-spacing:0.2px; }
+
+.btn{ background:none; border:none; cursor:pointer; padding:0.35rem; display:inline-flex; align-items:center; justify-content:center; }
+.icon-btn{ font-size:1rem; opacity:0.9; }
+
+.nav { margin-left: 0.5rem; flex:1; }
+.nav-list { list-style:none; margin:0; padding:0; display:flex; gap:1rem; align-items:center; }
+.nav-link{
+  text-decoration:none; color:var(--text); padding:0.5rem 0.6rem; border-radius:8px; font-weight:500; display:inline-flex; align-items:center; gap:0.4rem;
+}
+.nav-link:hover, .nav-link:focus{ background:var(--glass); outline:none; }
+
+.has-dropdown { position:relative; }
+.dropdown-toggle{ display:inline-flex; align-items:center; gap:0.4rem; background:none; border:none; font:inherit; padding:0.5rem 0.6rem; border-radius:8px; cursor:pointer; }
+.dropdown{ position:absolute; left:0; top:calc(100% + 8px); min-width:180px; background:linear-gradient(180deg, #fff, #fbfdff); border-radius:10px; box-shadow:0 12px 30px rgba(2,6,23,0.12); padding:0.5rem; list-style:none; border:1px solid rgba(15,23,42,0.04); transform-origin:top; opacity:0; visibility:hidden; transform:translateY(-6px); transition:all .18s ease; z-index:30; }
+.dropdown a{ display:block; padding:0.5rem 0.75rem; color:var(--text); text-decoration:none; border-radius:6px; font-size:0.95rem; }
+.dropdown a:hover{ background:var(--glass); color:var(--accent); }
+
+.dropdown-right{ left:auto; right:0; }
+
+.nav-actions{ display:flex; gap:0.75rem; align-items:center; margin-left:auto; }
+
+.search-wrap{ position:relative; display:flex; align-items:center; gap:0.4rem; }
+.search-form{ position:absolute; right:0; top:calc(100% + 8px); background:#fff; padding:0.45rem; border-radius:10px; border:1px solid rgba(15,23,42,0.04); box-shadow:0 10px 24px rgba(2,6,23,0.08); transform-origin:top; opacity:0; visibility:hidden; transform:translateY(-6px); transition:all .18s ease; }
+.search-form input{ width:200px; padding:0.45rem 0.6rem; border-radius:8px; border:1px solid rgba(15,23,42,0.06); font-size:0.95rem; }
+
+.profile-btn{ border-radius:999px; overflow:hidden; padding:2px; }
+.avatar{ width:36px; height:36px; border-radius:999px; object-fit:cover; display:block; }
+
+.burger{ display:none; }
+.burger-line{ width:22px; height:2px; background:var(--text); display:block; margin:3px 0; border-radius:2px; opacity:0.9; }
+
+/* Visible states (controlled by JS toggling classes) */
+.show-dropdown .dropdown, .show-search .search-form { opacity:1; visibility:visible; transform:translateY(0); }
+.nav-open { display:block; }
+
+.header-content h1 {
+    font-family: sans-serif;
+    font-size: 75px;
+    text-transform: uppercase;
+    line-height: 80px;
+    color: #f9fafc;
+    margin-bottom: 35px;
+}
+.header-content p {
+    font-size: 16px;
+    color: #c5c5c5;
+    padding: 0 250px;
+    margin-bottom:25px;
+}
+.btn-1 {
+    display: inline-block;
+    padding: 11px 35px;
+    background-color: #ce967b;
+    color: #f9fafc;
+    text-transform: uppercase;
+}
+.btn-1:hover {
+    background-color: #ebad8d;
+}
+                    /*-----------------------------------------------*/
+                    /*>>>>>>>>>>>>> Styles Del Carrucel <<<<<<<<<<<<<*/
+                    /*-----------------------------------------------*/
+
+
+.carousel{
+width: 100%;
+height: 550px;
+padding: 0;
+margin: 0;
+border: 0;
+position:relative;
+overflow:hidden;
+}
+
+.slides{
+display:flex;
+width:100%;
+height:100%;
+transition:transform 600ms ease;
+}
+
+
+.slide{
+min-width:100%;
+height:100%;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+}
+
+
+.s1{background-image: linear-gradient( rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(../imagenes/bebidas/lattle\ de\ arandanos.webp);}
+.s2{background-image: linear-gradient( rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(../imagenes/PANES-SALADOS/PAN\ BAGUETTE.jpg);}
+.s3{background-image: linear-gradient( rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(../imagenes/PANES-SEMIDULCES/CROISSANT\ DE\ MANTEQUILLA.jpg);}
+.s4{background-image: linear-gradient( rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(../imagenes/postres/pionono\ de\ chocolate.avif);}
+.s5{background-image: linear-gradient( rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(../imagenes/postresHelados/donas.jpg);}
+.s6{background-image: linear-gradient( rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(../imagenes/bebidas/affogato.webp);}
+.s7{background-image: linear-gradient( rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(../imagenes/PANES-SALADOS/PAN\ CIABATTA.jpg);}
+.s8{background-image: linear-gradient( rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(../imagenes/PANES-SEMIDULCES/CROISSANT\ DE\ JAMON\ Y\ QUESO.jpg);}
+.s9{background-image: linear-gradient( rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(../imagenes/postres/alfajores.jpg);}
+.s10{background-image: linear-gradient( rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url(../imagenes/postresHelados/mil\ hojas\ de\ duranzo.jpeg);}
+
+
+.nave{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+width:48px;height:48px;border-radius:50%;
+background:rgba(0,0,0,.45);
+display:flex;align-items:center;justify-content:center;
+cursor:pointer;color:#fff;font-size:30px;border:none;
+z-index: 2;
+}
+.left{left:12px}
+.right{right:12px}
+
+
+.dots{
+position:absolute;left:50%;bottom:12px;
+transform:translateX(-50%);
+display:flex;gap:8px;
+}
+.dot{
+width:12px;height:12px;border-radius:50%;
+background:rgba(255,255,255,.45);
+cursor:pointer;
+}
+.dot.active{background:#fff}
+
+.img{
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    min-height: 10vh;
+    display: flex;
+    align-items: center;
+}
+.separataDeTarjeta{background-image: url(../iconos-favicons/separador-removebg-preview.png);width: 100%;height: 150px;}
+
+                    /*-----------------------------------------------*/
+                    /*>>>>>>>>>>>>>        Tipos     <<<<<<<<<<<<<<<<*/
+                    /*-----------------------------------------------*/
+.panadería{
+    padding: 100px 0;
+    background-color: #e1e1e1;
+    position: relative;
+}
+.panadería-content {
+    text-align: center;
+}
+
+.panadería-content h2 {
+    font-size: 55px;
+    line-height: 70px;
+    color: #323337;
+    text-transform: uppercase;
+    padding: 0 250px;
+    margin-bottom: 15px;
+}
+.txt-p {
+    font-size: 16px;
+    color: #414247;
+    padding: 0 250px;
+    margin-bottom: 35px;
+}
+.panadería-group{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+.panadería-1 {
+    padding: 0 25px;
+}
+.panadería-1 img {
+    width: 250px;
+    height: 270px;
+}
+.panadería-img1 {
+    position: absolute;
+    top: 0px;
+    right: 0;
+    width: 350px;
+    height: 300px;
+}
+.panadería-img2 {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 350px;
+    height: 300px;
+}
+.panadería-1 h3 { 
+    color: #323337;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+                    /*-----------------------------------------------*/
+                    /*>>>>>>>>>>>> Tarjetas De Panes  <<<<<<<<<<<<<<<*/
+                    /*-----------------------------------------------*/
+    .TarjetasDePanes {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    }
+    .cartas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    }
+    .carta {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.2s;
+    }
+    .carta:hover {
+    transform: translateY(-5px);
+    }
+    .carta img {
+    width: 100%;
+    height: 350px;
+    }
+    .carta-content {
+    padding: 20px;
+    }
+    .carta-content h3 {
+    margin-top: 0;
+    text-align: center;
+    }
+    .adopt-btn {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #ce967b;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    }
+    .adopt-btn:hover {
+    background-color: #ebad8d;
+    }
+                    /*-----------------------------------------------*/
+                    /*>>>>>>>   BENEFICIOS DE TENER PERRO <<<<<<<<<<<*/
+                    /*-----------------------------------------------*/
+.general{
+    display: flex;
+}
+.general-1{
+    width: 50%;
+    padding: 100px 250px 100px 100px;
+    background-color: #e1e2e6;
+}
+.general-2 {
+    background-image: url(../iconos-favicons/1.avif);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+}
+.general-3 {
+    background-image: url(../iconos-favicons/2.webp);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 50%;
+}
+h2 {
+    text-align: center;
+    font-size: 50px;
+    line-height: 70px;
+    color: #323337;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+p{
+    font-size: 16px;
+    color: #414247;
+    margin: 25px 0 45px 0;
+}
+
+                    /*-----------------------------------------------*/
+                    /*>>>>>>>>>>>>>>>      footer    <<<<<<<<<<<<<<<<*/
+                    /*-----------------------------------------------*/
+.footer {
+    padding: 100px 0;
+    background-color: #000000;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+.link h3 {
+    font-size: 18px;
+    color: #f9fafc;
+    margin-bottom: 15px;
+}
+
+.link a {
+    font-size: 16px;
+    color: #c5c5c5;
+    display: block;
+    margin-bottom: 15px;
+}
+.derechos {
+    font-size: 16px;
+    color: #c5c5c5;
+    text-align: center;
+}
+.link a img {
+    width: 20px;
+}
+
+@media(max-width:900px){:root{--w:90vw;--h:50vw}}
